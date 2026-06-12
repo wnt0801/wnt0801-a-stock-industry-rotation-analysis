@@ -78,7 +78,3 @@ pip install -r requirements.txt
 notebooks/01_data_fetch.ipynb
 notebooks/02_conclusion.ipynb
 ```
-
-
-- **环境分类优化**:测试不同滚动窗口(10/20/60 日)与阈值(±3%/±5%/±8%)对结论的影响
-- **拓展至个股层面**:从行业指数下沉到行业内龙头股,观察"行业β"和"个股α"的分离效应
